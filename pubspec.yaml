@@ -12,7 +12,6 @@ dependencies:
   firebase_core: any
   firebase_auth: any
   cloud_firestore: any
-  firebase_storage: any
   firebase_messaging: any
 
 dev_dependencies:
